@@ -17,7 +17,7 @@ test ("Test the Saleforce Login functions:",async({page})=>{
      // To verify the Password label present in the UI
     await expect(page.getByRole("textbox",{name:"Password"})).toBeVisible();
     // To Fill out valid Password 
-    await page.getByRole("textbox",{name: "Password"}).fill("Salesforcepwd@123456#");
+    await page.getByRole("textbox",{name: "Password"}).fill("");
      // To verify the Remember me label present in the UI
     await expect(page.getByRole("checkbox",{name:"Remember me"})).toBeVisible();
     // To Check the Remember me checkbox in the UI
